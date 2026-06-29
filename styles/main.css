@@ -1,0 +1,18 @@
+@import 'base/normalize.css';
+@import 'base/fonts.css';
+@import 'base/variables.css';
+@import 'base/utils.css';
+@import 'base/globals.css';
+
+@import 'components/button.css';
+@import 'components/input.css';
+
+@import 'sections/header.css';
+@import 'sections/banner.css';
+@import 'sections/motivation.css';
+@import 'sections/training-types.css';
+@import 'sections/join-us.css';
+@import 'sections/location.css';
+@import 'sections/family.css';
+@import 'sections/calculate.css';
+@import 'sections/footer.css';
